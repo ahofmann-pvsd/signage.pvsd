@@ -35,7 +35,8 @@
   "default": "Default-Site.html",
   "_comment": "The following devices are Hallpass Kiosks, the first one is HS and the second is West",
   "251762": "https://hallpass.pvsd.org/kiosk?token=_UPhC3Rra_BthXNktFRXY430RE-NeyKG",
-  "211153": "https://hallpass.pvsd.org/kiosk?token=afdsQaOXRBq9SfwSQ9hhGGDFROXwNG-3"
-  
+  "211153": "https://hallpass.pvsd.org/kiosk?token=afdsQaOXRBq9SfwSQ9hhGGDFROXwNG-3",
+  "_comment": "The following devices are Red Rover RFID Timeclock Kiosks",
+  "210545": "https://kiosk.redroverk12.com/YSWINH"
   
 }
