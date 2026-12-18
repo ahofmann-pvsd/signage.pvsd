@@ -34,12 +34,28 @@
   "4816": "https://signage.pvsd.org/index.php/foyer/sc-lib/",
   "5766": "https://signage.pvsd.org/index.php/foyer/so-display/",
   "default": "Default-Site.html",
+  
   "_comment": "The following devices are Hallpass Kiosks, the first one is HS and the second is West",
   "251762": "https://hallpass.pvsd.org/kiosk?token=_UPhC3Rra_BthXNktFRXY430RE-NeyKG",
   "211153": "https://hallpass.pvsd.org/kiosk?token=afdsQaOXRBq9SfwSQ9hhGGDFROXwNG-3",
+  
   "_comment": "The following devices are Red Rover RFID Timeclock Kiosks",
   "210545": "https://kiosk.redroverk12.com/YSWINH",
   "220874": "https://kiosk.redroverk12.com/HDZPU0",
-  "210926": "https://kiosk.redroverk12.com/2NHNLQ"
+  "210926": "https://kiosk.redroverk12.com/2NHNLQ",
+
+  "_comment": "The following devices are Viking Block/Viking Zone Scanner devices at the High School",
+  "191410": "https://checkin.pvsd.org/input-entry-gym",
+  "191385": "https://checkin.pvsd.org/input-entry-gym",
+  "191375": "https://checkin.pvsd.org/input-entry-gym",
+  "8105": "https://checkin.pvsd.org/input-entry-gym",
+  "191587": "https://checkin.pvsd.org/input-entry-gym",
+  "191403": "https://checkin.pvsd.org/input-entry-gym",
+  "191397": "https://checkin.pvsd.org/input-entry-bus-loop",
+  "191584": "https://checkin.pvsd.org/input-entry-bus-loop",
+  "191474": "https://checkin.pvsd.org/input-entry-bus-loop",
+  "191409": "https://checkin.pvsd.org/input-entry-bus-loop",
+  "191506": "https://checkin.pvsd.org/input-entry-bus-loop",
+  "191382": "https://checkin.pvsd.org/input-entry-bus-loop"
   
 }
